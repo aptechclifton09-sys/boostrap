@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <script>
+        function myfunction(){
+            let selectimages=document.getElementById("selectimage").value;
+            if(selectimages=="tecno"){
+                document.getElementById("image").src="tecno.jfif";
+            }
+            else if(selectimages=="samsung"){
+                document.getElementById("image").src="smasung.jfif";
+            }
+
+            else if(selectimages=="infinix"){
+                document.getElementById("image").src="infinix.jfif";
+            }
+            
+        }
+    </script>
+
+
+    <h1>image change</h1>
+
+
+    <select name="" id="selectimage">
+        <option value="tecno">tecno</option>
+        <option value="samsung">samsung</option>
+        <option value="infinix">infinix</option>
+    </select>
+
+
+    <img src="tecno.jfif" alt="" id="image" height="200" width="200">
+
+
+    <button type="submit" onclick="myfunction()">submit</button>
+</body>
+</html>
